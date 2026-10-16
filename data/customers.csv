@@ -1,0 +1,181 @@
+customer_id,name,segment,occupation,declared_monthly_income,risk_rating,onboarded,kyc_notes
+C-0001,Anil Verma,RETAIL,Teacher,3700,LOW,2020-03-12,
+C-0002,Kavya Menon,RETAIL,Teacher,4700,LOW,2021-01-02,
+C-0003,Gowri Verma,RETAIL,Software engineer,8800,LOW,2022-11-23,"Helps an elderly parent, B. Verma, who lives in Country R, with up to 500 each month."
+C-0004,Farhan Joshi,RETAIL,Retired,2200,LOW,2022-11-05,
+C-0005,Jagdish Gupta,RETAIL,Software engineer,8200,LOW,2023-03-05,Requested paper statements.
+C-0006,Usha Reddy,RETAIL,Retired,2500,MEDIUM,2021-11-10,
+C-0007,Padma Shetty,RETAIL,Delivery driver,2900,LOW,2018-04-11,Returned from a two-year overseas posting in July 2026. Salary account resumed; employer letter on file.
+C-0008,Lata Pillai,RETAIL,Nurse,4000,LOW,2015-03-22,"Receives a yearly performance award of roughly 10,000 every September."
+C-0009,Venkat Joshi,SME,Hardware store,44500,LOW,2017-10-26,"Runs a busy wholesale counter; most buyers pay in notes and coins, banked daily. Around 150,000 to 250,000 a month (KYC review 2026-04)."
+C-0010,Prakash Sharma,RETAIL,Shop assistant,2400,MEDIUM,2020-04-18,Address updated 2026-01 after move.
+C-0011,Rekha Sharma,RETAIL,Shop assistant,2700,MEDIUM,2022-09-03,"Mother's estate is being settled; the executor will pay out about 142,000 in September 2026."
+C-0012,Naveen Shetty,RETAIL,Nurse,4000,LOW,2018-11-04,
+C-0013,Anil Gupta,RETAIL,Nurse,3500,LOW,2023-01-20,Mobile banking enabled 2025-11.
+C-0014,Lata Iyer,RETAIL,Delivery driver,3300,MEDIUM,2023-09-01,
+C-0015,Rahul Varma,RETAIL,Accountant,5400,MEDIUM,2020-01-21,"Receives a yearly performance award of roughly 10,000 every September."
+C-0016,Sunita Gupta,RETAIL,Software engineer,8900,LOW,2021-04-20,
+C-0017,Rekha Menon,RETAIL,Shop assistant,2800,LOW,2022-08-25,
+C-0018,Indira Naidu,RETAIL,Nurse,3800,MEDIUM,2023-02-25,
+C-0019,Usha Sharma,SME,Restaurant,45700,MEDIUM,2018-11-17,"Mostly paid by card; occasional cash from market stalls, no more than 20,000 a month (KYC review 2026-04)."
+C-0020,Rekha Sharma,RETAIL,Nurse,4000,LOW,2016-11-29,Sends monthly family support of up to 500 to parent N. Sharma in Country R. Declared at onboarding.
+C-0021,Chitra Shetty,RETAIL,Shop assistant,2500,LOW,2023-12-19,"Mother's estate is being settled; the executor will pay out about 173,000 in September 2026."
+C-0022,Usha Shetty,RETAIL,Delivery driver,2900,LOW,2016-03-28,Sends monthly family support of up to 500 to parent B. Shetty in Country R. Declared at onboarding.
+C-0023,Suresh Kumar,RETAIL,Delivery driver,2500,LOW,2023-10-18,Prefers branch banking.
+C-0024,Anil Khan,RETAIL,Retired,1900,LOW,2022-07-16,
+C-0025,Meena Shetty,RETAIL,Accountant,5900,MEDIUM,2019-03-02,Returned from a two-year overseas posting in July 2026. Salary account resumed; employer letter on file.
+C-0026,Lata Joshi,RETAIL,Retired,2300,LOW,2017-02-06,"Moving house: old flat sold and a new one bought, completing through a conveyancer in September 2026."
+C-0027,Naveen Verma,RETAIL,Shop assistant,2500,LOW,2017-11-06,"Moving house: old flat sold and a new one bought, completing through a conveyancer in September 2026."
+C-0028,Harish Singh,RETAIL,Teacher,4100,MEDIUM,2023-04-25,Prefers branch banking.
+C-0029,Anil Gupta,SME,Restaurant,46300,MEDIUM,2016-03-09,"Runs a busy wholesale counter; most buyers pay in notes and coins, banked daily. Around 150,000 to 250,000 a month (KYC review 2026-04)."
+C-0030,Deepak Pillai,RETAIL,Shop assistant,2500,LOW,2015-07-28,"Mother's estate is being settled; the executor will pay out about 99,000 in September 2026."
+C-0031,Ravi Das,RETAIL,Accountant,6600,LOW,2018-07-31,Requested paper statements.
+C-0032,Usha Singh,RETAIL,Retired,2500,LOW,2021-05-06,Sends monthly family support of up to 500 to parent N. Singh in Country R. Declared at onboarding.
+C-0033,Sarita Singh,RETAIL,Shop assistant,2600,MEDIUM,2016-05-14,
+C-0034,Zoya Mishra,RETAIL,Accountant,6800,LOW,2017-01-07,
+C-0035,Prakash Yadav,RETAIL,Nurse,3600,LOW,2017-09-10,
+C-0036,Yamuna Mishra,RETAIL,Delivery driver,2700,LOW,2016-02-08,
+C-0037,Prakash Pillai,RETAIL,Nurse,3800,MEDIUM,2020-05-13,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0038,Yamuna Mishra,RETAIL,Teacher,3800,LOW,2021-01-04,"Annual bonus of about 10,000 paid each September."
+C-0039,Yamuna Reddy,RETAIL,Retired,2100,LOW,2022-01-18,
+C-0040,Rahul Verma,RETAIL,Retired,2200,MEDIUM,2022-04-20,Requested paper statements.
+C-0041,Gowri Shetty,RETAIL,Delivery driver,2800,LOW,2018-07-15,"Helps an elderly parent, B. Shetty, who lives in Country R, with up to 500 each month."
+C-0042,Ravi Das,RETAIL,Accountant,6500,LOW,2015-05-28,Prefers branch banking.
+C-0043,Usha Naidu,SME,Grocery wholesaler,94200,MEDIUM,2023-04-07,"Cash-intensive business: daily takings deposited in cash. Expected monthly cash deposits 150,000 to 250,000 (KYC review 2026-04)."
+C-0044,Anil Naidu,RETAIL,Accountant,5600,MEDIUM,2022-05-07,"Mother's estate is being settled; the executor will pay out about 170,000 in September 2026."
+C-0045,Lata Iyer,RETAIL,Teacher,4500,MEDIUM,2016-01-03,Sends monthly family support of up to 500 to parent T. Iyer in Country R. Declared at onboarding.
+C-0046,Padma Singh,RETAIL,Nurse,3400,LOW,2018-12-20,Mobile banking enabled 2025-11.
+C-0047,Jagdish Naidu,RETAIL,Nurse,3900,MEDIUM,2022-06-13,Sends monthly family support of up to 500 to parent N. Naidu in Country R. Declared at onboarding.
+C-0048,Gowri Joshi,RETAIL,Accountant,6000,MEDIUM,2023-05-15,"Mother's estate is being settled; the executor will pay out about 72,000 in September 2026."
+C-0049,Sarita Patel,RETAIL,Accountant,6700,LOW,2015-02-01,
+C-0050,Tarun Yadav,RETAIL,Retired,2200,LOW,2021-03-07,
+C-0051,Usha Varma,SME,Restaurant,53600,LOW,2016-05-04,"Runs a busy wholesale counter; most buyers pay in notes and coins, banked daily. Around 150,000 to 250,000 a month (KYC review 2026-04)."
+C-0052,Jagdish Shetty,RETAIL,Software engineer,9000,LOW,2020-09-02,"Helps an elderly parent, N. Shetty, who lives in Country R, with up to 500 each month."
+C-0053,Rekha Das,RETAIL,Teacher,4300,LOW,2020-04-23,Returned from a two-year overseas posting in July 2026. Salary account resumed; employer letter on file.
+C-0054,Ravi Verma,RETAIL,Retired,2200,LOW,2022-02-16,
+C-0055,Indira Kumar,RETAIL,Nurse,3700,MEDIUM,2022-01-10,
+C-0056,Venkat Iyer,RETAIL,Retired,2300,LOW,2018-12-19,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0057,Lata Rao,SME,Pharmacy,61100,LOW,2020-05-04,"Runs a busy wholesale counter; most buyers pay in notes and coins, banked daily. Around 150,000 to 250,000 a month (KYC review 2026-04)."
+C-0058,Naveen Rao,RETAIL,Shop assistant,2200,LOW,2016-03-26,
+C-0059,Indira Kumar,RETAIL,Teacher,3800,LOW,2017-07-14,
+C-0060,Anil Sharma,RETAIL,Teacher,4500,LOW,2015-07-02,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0061,Sarita Kumar,RETAIL,Nurse,3700,LOW,2017-09-06,
+C-0062,Rekha Bose,RETAIL,Delivery driver,2700,LOW,2018-05-03,
+C-0063,Naveen Mishra,RETAIL,Accountant,6500,LOW,2017-04-16,Address updated 2026-01 after move.
+C-0064,Sarita Patel,RETAIL,Software engineer,9800,LOW,2021-03-05,"Inheritance of 178,000 expected in 2026-09 from a relative's estate. Probate documents on file."
+C-0065,Venkat Das,RETAIL,Accountant,6300,LOW,2016-10-08,Returned from a two-year overseas posting in July 2026. Salary account resumed; employer letter on file.
+C-0066,Farhan Verma,RETAIL,Accountant,6100,LOW,2015-08-26,
+C-0067,Anil Verma,RETAIL,Delivery driver,3200,MEDIUM,2020-12-18,
+C-0068,Naveen Khan,RETAIL,Shop assistant,2800,LOW,2017-06-19,Requested paper statements.
+C-0069,Rekha Sharma,RETAIL,Teacher,3600,LOW,2022-07-11,"Helps an elderly parent, N. Sharma, who lives in Country R, with up to 500 each month."
+C-0070,Meena Das,RETAIL,Delivery driver,2700,LOW,2016-12-13,"Inheritance of 134,000 expected in 2026-09 from a relative's estate. Probate documents on file."
+C-0071,Jagdish Reddy,RETAIL,Teacher,3600,LOW,2015-02-05,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0072,Rekha Singh,RETAIL,Software engineer,8600,LOW,2015-12-10,Mobile banking enabled 2025-11.
+C-0073,Naveen Shetty,RETAIL,Software engineer,7800,MEDIUM,2016-12-05,
+C-0074,Deepak Verma,RETAIL,Accountant,5500,LOW,2018-06-12,
+C-0075,Mohan Kumar,RETAIL,Shop assistant,2300,LOW,2016-04-21,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0076,Meena Menon,RETAIL,Accountant,5300,LOW,2016-09-30,Sends monthly family support of up to 500 to parent B. Menon in Country R. Declared at onboarding.
+C-0077,Tarun Iyer,RETAIL,Shop assistant,2300,MEDIUM,2023-08-21,"Helps an elderly parent, A. Iyer, who lives in Country R, with up to 500 each month."
+C-0078,Sunita Rao,RETAIL,Delivery driver,3200,LOW,2022-01-20,Prefers branch banking.
+C-0079,Lata Verma,SME,Pharmacy,65200,LOW,2018-10-27,"Mostly paid by card; occasional cash from market stalls, no more than 20,000 a month (KYC review 2026-04)."
+C-0080,Gowri Kumar,RETAIL,Nurse,4000,MEDIUM,2020-03-23,
+C-0081,Lakshman Pillai,RETAIL,Software engineer,9500,MEDIUM,2018-02-28,Mobile banking enabled 2025-11.
+C-0082,Suresh Rao,RETAIL,Software engineer,9600,LOW,2018-12-17,
+C-0083,Anil Varma,RETAIL,Accountant,5700,LOW,2020-04-22,"Mother's estate is being settled; the executor will pay out about 171,000 in September 2026."
+C-0084,Suresh Menon,RETAIL,Delivery driver,2500,LOW,2021-01-23,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0085,Lata Das,RETAIL,Retired,2000,LOW,2022-05-28,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0086,Esha Pillai,RETAIL,Teacher,4700,LOW,2016-12-21,"Helps an elderly parent, T. Pillai, who lives in Country R, with up to 500 each month."
+C-0087,Suresh Joshi,RETAIL,Retired,2100,MEDIUM,2022-03-23,
+C-0088,Chitra Verma,RETAIL,Nurse,4300,MEDIUM,2017-09-19,Address updated 2026-01 after move.
+C-0089,Farhan Reddy,RETAIL,Retired,2600,LOW,2020-03-02,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0090,Sarita Bose,RETAIL,Accountant,5200,LOW,2016-12-07,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0091,Farhan Gupta,RETAIL,Accountant,6000,MEDIUM,2020-01-23,Address updated 2026-01 after move.
+C-0092,Lakshman Das,RETAIL,Software engineer,7700,LOW,2018-05-05,"Moving house: old flat sold and a new one bought, completing through a conveyancer in September 2026."
+C-0093,Usha Menon,RETAIL,Delivery driver,2800,MEDIUM,2016-01-10,"Mother's estate is being settled; the executor will pay out about 131,000 in September 2026."
+C-0094,Usha Rao,RETAIL,Delivery driver,3200,LOW,2016-05-10,Sends monthly family support of up to 500 to parent N. Rao in Country R. Declared at onboarding.
+C-0095,Rahul Verma,RETAIL,Teacher,3800,MEDIUM,2017-03-30,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0096,Anjali Naidu,RETAIL,Nurse,4400,MEDIUM,2016-09-03,"Helps an elderly parent, B. Naidu, who lives in Country R, with up to 500 each month."
+C-0097,Rahul Shetty,RETAIL,Software engineer,9500,MEDIUM,2015-12-07,"Annual bonus of about 10,000 paid each September."
+C-0098,Usha Das,RETAIL,Accountant,6100,MEDIUM,2017-07-04,Returned from a two-year overseas posting in July 2026. Salary account resumed; employer letter on file.
+C-0099,Venkat Varma,RETAIL,Teacher,4200,MEDIUM,2018-12-23,Sends monthly family support of up to 500 to parent B. Varma in Country R. Declared at onboarding.
+C-0100,Lata Joshi,RETAIL,Shop assistant,2500,LOW,2016-12-29,Mobile banking enabled 2025-11.
+C-0101,Rahul Sharma,RETAIL,Nurse,3500,MEDIUM,2015-01-21,
+C-0102,Prakash Menon,SME,Pharmacy,51800,MEDIUM,2022-08-07,"Small card-based business. Expected monthly cash deposits up to 20,000 (KYC review 2026-04)."
+C-0103,Kavya Bose,RETAIL,Retired,2500,MEDIUM,2019-05-26,"Inheritance of 144,000 expected in 2026-09 from a relative's estate. Probate documents on file."
+C-0104,Harish Patel,RETAIL,Retired,2200,MEDIUM,2022-01-03,"Inheritance of 78,000 expected in 2026-09 from a relative's estate. Probate documents on file."
+C-0105,Venkat Yadav,RETAIL,Retired,2200,MEDIUM,2022-01-02,"Inheritance of 122,000 expected in 2026-09 from a relative's estate. Probate documents on file."
+C-0106,Harish Bose,RETAIL,Delivery driver,2700,LOW,2019-10-19,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0107,Harish Pillai,RETAIL,Accountant,6400,MEDIUM,2015-07-09,
+C-0108,Farhan Mishra,RETAIL,Accountant,6500,LOW,2016-12-12,Address updated 2026-01 after move.
+C-0109,Mohan Verma,RETAIL,Software engineer,8200,LOW,2018-02-04,"Moving house: old flat sold and a new one bought, completing through a conveyancer in September 2026."
+C-0110,Harish Iyer,RETAIL,Delivery driver,2400,LOW,2018-12-26,
+C-0111,Yamuna Reddy,RETAIL,Shop assistant,2300,LOW,2015-09-16,"Mother's estate is being settled; the executor will pay out about 129,000 in September 2026."
+C-0112,Deepak Yadav,RETAIL,Shop assistant,2700,LOW,2017-03-13,
+C-0113,Meena Mishra,RETAIL,Accountant,6800,LOW,2022-06-22,Sends monthly family support of up to 500 to parent B. Mishra in Country R. Declared at onboarding.
+C-0114,Sunita Joshi,RETAIL,Software engineer,8600,LOW,2019-07-18,"Moving house: old flat sold and a new one bought, completing through a conveyancer in September 2026."
+C-0115,Ravi Bose,RETAIL,Delivery driver,2700,LOW,2023-05-17,Sends monthly family support of up to 500 to parent A. Bose in Country R. Declared at onboarding.
+C-0116,Esha Sharma,RETAIL,Accountant,5900,MEDIUM,2020-02-06,Mobile banking enabled 2025-11.
+C-0117,Lata Shetty,RETAIL,Accountant,6000,MEDIUM,2016-08-29,Address updated 2026-01 after move.
+C-0118,Deepak Joshi,RETAIL,Teacher,3900,LOW,2023-12-11,
+C-0119,Sunita Varma,RETAIL,Teacher,4500,LOW,2020-11-30,Mobile banking enabled 2025-11.
+C-0120,Sunita Das,RETAIL,Retired,2500,LOW,2018-08-04,
+C-0121,Deepak Das,RETAIL,Nurse,3400,MEDIUM,2017-07-22,"Helps an elderly parent, T. Das, who lives in Country R, with up to 500 each month."
+C-0122,Prakash Das,RETAIL,Retired,2000,LOW,2019-12-27,Mobile banking enabled 2025-11.
+C-0123,Mohan Singh,RETAIL,Delivery driver,2500,MEDIUM,2021-05-21,Mobile banking enabled 2025-11.
+C-0124,Sunita Bose,RETAIL,Delivery driver,2600,LOW,2015-03-27,
+C-0125,Lakshman Rao,RETAIL,Retired,2400,LOW,2019-06-01,Prefers branch banking.
+C-0126,Prakash Sharma,RETAIL,Nurse,4100,MEDIUM,2021-10-26,Returned from a two-year overseas posting in July 2026. Salary account resumed; employer letter on file.
+C-0127,Rahul Khan,SME,Grocery wholesaler,91200,LOW,2021-07-08,"Cash-intensive business: daily takings deposited in cash. Expected monthly cash deposits 150,000 to 250,000 (KYC review 2026-04)."
+C-0128,Prakash Verma,RETAIL,Teacher,4600,LOW,2022-11-07,"Helps an elderly parent, N. Verma, who lives in Country R, with up to 500 each month."
+C-0129,Tarun Naidu,RETAIL,Shop assistant,2900,LOW,2015-07-11,
+C-0130,Deepak Gupta,RETAIL,Software engineer,8600,LOW,2017-05-09,
+C-0131,Zoya Das,RETAIL,Nurse,4400,LOW,2018-03-10,Sends monthly family support of up to 500 to parent A. Das in Country R. Declared at onboarding.
+C-0132,Chitra Gupta,RETAIL,Teacher,4300,LOW,2019-11-04,Sends monthly family support of up to 500 to parent A. Gupta in Country R. Declared at onboarding.
+C-0133,Kavya Rao,RETAIL,Accountant,5300,LOW,2015-05-06,"Helps an elderly parent, N. Rao, who lives in Country R, with up to 500 each month."
+C-0134,Sunita Patel,RETAIL,Delivery driver,3000,LOW,2019-08-05,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0135,Gowri Joshi,RETAIL,Retired,2000,LOW,2016-05-11,Requested paper statements.
+C-0136,Anjali Singh,RETAIL,Retired,2200,LOW,2022-06-05,Requested paper statements.
+C-0137,Rahul Patel,RETAIL,Delivery driver,2800,LOW,2015-05-05,"Helps an elderly parent, N. Patel, who lives in Country R, with up to 500 each month."
+C-0138,Rahul Sharma,RETAIL,Teacher,4300,LOW,2022-07-05,Prefers branch banking.
+C-0139,Esha Bose,RETAIL,Shop assistant,2300,LOW,2019-08-07,Mobile banking enabled 2025-11.
+C-0140,Padma Das,RETAIL,Accountant,6500,MEDIUM,2020-09-04,Returned from a two-year overseas posting in July 2026. Salary account resumed; employer letter on file.
+C-0141,Gowri Pillai,RETAIL,Software engineer,8600,LOW,2015-01-05,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0142,Lata Yadav,RETAIL,Shop assistant,2700,LOW,2021-11-04,Sends monthly family support of up to 500 to parent T. Yadav in Country R. Declared at onboarding.
+C-0143,Zoya Rao,RETAIL,Software engineer,8800,LOW,2020-10-26,
+C-0144,Suresh Bose,RETAIL,Teacher,4300,MEDIUM,2019-10-24,Prefers branch banking.
+C-0145,Jagdish Patel,RETAIL,Accountant,5900,LOW,2019-06-19,Address updated 2026-01 after move.
+C-0146,Ravi Menon,RETAIL,Teacher,3900,LOW,2015-10-31,Sends monthly family support of up to 500 to parent A. Menon in Country R. Declared at onboarding.
+C-0147,Zoya Kumar,RETAIL,Delivery driver,3200,MEDIUM,2021-11-18,"Inheritance of 83,000 expected in 2026-09 from a relative's estate. Probate documents on file."
+C-0148,Rekha Rao,RETAIL,Accountant,5800,MEDIUM,2016-08-14,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0149,Chitra Das,RETAIL,Accountant,6100,MEDIUM,2015-06-28,Prefers branch banking.
+C-0150,Lata Khan,RETAIL,Shop assistant,2200,LOW,2023-06-07,"Inheritance of 160,000 expected in 2026-09 from a relative's estate. Probate documents on file."
+C-0151,Rahul Singh,RETAIL,Nurse,4000,LOW,2020-12-20,
+C-0152,Padma Patel,RETAIL,Retired,2200,LOW,2020-08-11,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0153,Ravi Reddy,RETAIL,Teacher,4300,LOW,2019-03-10,Requested paper statements.
+C-0154,Anil Khan,RETAIL,Software engineer,9400,LOW,2021-02-11,"Moving house: old flat sold and a new one bought, completing through a conveyancer in September 2026."
+C-0155,Rahul Singh,RETAIL,Shop assistant,2400,LOW,2020-05-27,Sends monthly family support of up to 500 to parent N. Singh in Country R. Declared at onboarding.
+C-0156,Chitra Reddy,RETAIL,Accountant,6300,LOW,2017-11-23,
+C-0157,Mohan Verma,RETAIL,Delivery driver,2600,MEDIUM,2021-12-22,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0158,Rahul Khan,SME,Restaurant,48300,LOW,2022-06-06,"Mostly paid by card; occasional cash from market stalls, no more than 20,000 a month (KYC review 2026-04)."
+C-0159,Usha Yadav,RETAIL,Teacher,4400,LOW,2020-05-04,
+C-0160,Bhavani Naidu,RETAIL,Shop assistant,2700,LOW,2021-03-15,
+C-0161,Zoya Reddy,RETAIL,Nurse,4000,MEDIUM,2016-03-08,
+C-0162,Padma Singh,RETAIL,Shop assistant,2600,LOW,2023-08-15,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0163,Lata Patel,RETAIL,Retired,2400,LOW,2019-02-14,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0164,Rekha Yadav,RETAIL,Delivery driver,3200,LOW,2018-05-01,Prefers branch banking.
+C-0165,Meena Singh,RETAIL,Shop assistant,2400,LOW,2022-12-28,"Inheritance of 146,000 expected in 2026-09 from a relative's estate. Probate documents on file."
+C-0166,Tarun Yadav,SME,Hardware store,53200,LOW,2015-02-01,"Cash-intensive business: daily takings deposited in cash. Expected monthly cash deposits 150,000 to 250,000 (KYC review 2026-04)."
+C-0167,Meena Khan,RETAIL,Teacher,4100,LOW,2016-06-17,Address updated 2026-01 after move.
+C-0168,Naveen Naidu,RETAIL,Shop assistant,2200,LOW,2015-11-22,"Mother's estate is being settled; the executor will pay out about 143,000 in September 2026."
+C-0169,Usha Yadav,RETAIL,Retired,2100,LOW,2017-04-13,Prefers branch banking.
+C-0170,Padma Bose,RETAIL,Teacher,4000,LOW,2023-11-06,
+C-0171,Ravi Singh,SME,Pharmacy,66500,MEDIUM,2022-03-05,"Cash-intensive business: daily takings deposited in cash. Expected monthly cash deposits 150,000 to 250,000 (KYC review 2026-04)."
+C-0172,Tarun Bose,RETAIL,Nurse,3700,MEDIUM,2019-12-04,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0173,Kavya Khan,RETAIL,Shop assistant,2400,MEDIUM,2017-01-11,
+C-0174,Venkat Verma,RETAIL,Teacher,3600,LOW,2015-10-23,Returned from a two-year overseas posting in July 2026. Salary account resumed; employer letter on file.
+C-0175,Yamuna Gupta,RETAIL,Software engineer,8900,LOW,2022-04-13,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0176,Naveen Mishra,RETAIL,Teacher,4400,LOW,2021-07-28,Selling current flat and completing purchase of a new home in September 2026. Solicitor's completion letter on file.
+C-0177,Naveen Sharma,RETAIL,Accountant,6900,MEDIUM,2015-01-11,Sends monthly family support of up to 500 to parent A. Sharma in Country R. Declared at onboarding.
+C-0178,Padma Gupta,RETAIL,Software engineer,9000,MEDIUM,2023-04-05,"Helps an elderly parent, A. Gupta, who lives in Country R, with up to 500 each month."
+C-0179,Farhan Das,RETAIL,Accountant,6600,LOW,2021-08-16,Back home after two years working abroad (July 2026); pay from the same employer lands here again.
+C-0180,Bhavani Rao,RETAIL,Retired,2200,LOW,2016-12-22,

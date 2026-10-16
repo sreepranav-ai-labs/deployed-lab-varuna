@@ -1,0 +1,10 @@
+# Optional: a local model server for the lab. Then: docker compose exec ollama ollama pull qwen2.5:7b
+services:
+  ollama:
+    image: ollama/ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+volumes:
+  ollama:
