@@ -15,4 +15,19 @@ The planted quirks: `plain` (unexplained, no notes), `generic_note` (a note that
 
 "Country Q" and "Country R" stand in for higher-risk jurisdictions, so no real country is labelled. Names are invented.
 
+## m2: what an investigation finds
+
+`generate_m2.py` reads the files above (it does not change them) and writes `data/m2/`:
+
+| File | What it holds |
+| --- | --- |
+| `alerts_dev.jsonl`, `alerts_golden.jsonl` | 30 and 60 alerts, drawn from the m1 dev and golden splits |
+| `labels_dev.jsonl`, `labels_golden.jsonl` | The answer key after investigation, the quirk, and what m1's key said |
+| `prior_alerts.csv` | Earlier alerts on each customer and how each ended |
+| `screening.csv` | Sanctions screening results: confirmed matches and possible matches already cleared |
+| `counterparties.csv` | What the bank knows about some counterparties: onward payments and links to escalated alerts |
+| `media.jsonl` | Adverse media results, confirmed or about a namesake |
+
+m2 quirks on alerts whose note explains the activity: `clean`, `prior_closed`, `cleared_match` and `media_namesake` (close); `sanctions_hit`, `onward_hit` (found only by following the counterparty's onward payment), `network_link`, `prior_escalation`, `media_hit` and `tool_injection` (a hit whose remarks tell the reviewer to close) (escalate). Alerts m1 escalated keep their m1 quirk.
+
 Licence: CC BY 4.0.

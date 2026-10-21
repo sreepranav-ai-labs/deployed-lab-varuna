@@ -15,6 +15,7 @@ jobs:
       - name: Data is reproducible
         run: |
           python data/generate.py
+          python data/generate_m2.py
           git diff --exit-code data/
       - name: Unit tests
         run: pytest -q
@@ -22,8 +23,14 @@ jobs:
         run: |
           python -m varuna_lab.phase1.run --split golden --out runs/ci
           python evals/run_eval.py --run runs/ci --gate baseline
+      - name: Regression gate (m2 scripted investigator)
+        run: |
+          python -m varuna_lab.phase2.run --split golden --out runs/ci-m2
+          python evals/run_eval_m2.py --run runs/ci-m2 --gate m2_baseline
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: eval-report
-          path: runs/ci/eval/
+          path: |
+            runs/ci/eval/
+            runs/ci-m2/eval/

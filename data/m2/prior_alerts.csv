@@ -1,0 +1,94 @@
+alert_ref,customer_id,date,rule,outcome,summary
+P-0001,C-0001,2025-02-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0002,C-0004,2025-04-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0003,C-0004,2025-07-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0004,C-0005,2025-04-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0005,C-0006,2025-02-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0006,C-0007,2025-05-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0007,C-0007,2025-01-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0008,C-0007,2026-06-10,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Same pattern as now; covered by the note on file.
+P-0009,C-0009,2025-05-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0010,C-0010,2025-07-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0011,C-0011,2025-07-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0012,C-0012,2025-12-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0013,C-0021,2025-12-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0014,C-0022,2026-01-10,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Same pattern as now; covered by the note on file.
+P-0015,C-0026,2025-09-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0016,C-0026,2025-06-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0017,C-0032,2026-01-10,HIGH_RISK_JURISDICTION,ESCALATED_AND_REPORTED,Unexplained transfers; reported to the financial intelligence unit.
+P-0018,C-0041,2025-09-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0019,C-0043,2025-08-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0020,C-0043,2025-10-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0021,C-0047,2025-07-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0022,C-0047,2025-07-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0023,C-0053,2026-02-10,DORMANT_REACTIVATION,ESCALATED_AND_REPORTED,Unexplained transfers; reported to the financial intelligence unit.
+P-0024,C-0056,2026-01-10,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Same pattern as now; covered by the note on file.
+P-0025,C-0057,2025-04-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0026,C-0057,2025-05-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0027,C-0061,2025-10-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0028,C-0062,2025-01-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0029,C-0062,2025-12-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0030,C-0063,2025-01-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0031,C-0064,2025-04-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0032,C-0064,2025-10-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0033,C-0065,2025-10-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0034,C-0066,2025-06-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0035,C-0066,2025-12-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0036,C-0067,2025-08-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0037,C-0068,2025-07-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0038,C-0069,2025-03-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0039,C-0069,2025-03-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0040,C-0070,2025-12-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0041,C-0071,2025-07-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0042,C-0071,2025-11-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0043,C-0071,2026-04-10,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Same pattern as now; covered by the note on file.
+P-0044,C-0072,2025-08-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0045,C-0073,2025-09-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0046,C-0073,2025-10-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0047,C-0074,2025-03-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0048,C-0075,2025-04-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0049,C-0075,2025-08-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0050,C-0077,2025-06-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0051,C-0078,2025-10-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0052,C-0080,2025-07-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0053,C-0080,2025-12-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0054,C-0083,2025-12-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0055,C-0084,2025-12-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0056,C-0084,2026-01-10,RAPID_MOVEMENT,ESCALATED_AND_REPORTED,Unexplained transfers; reported to the financial intelligence unit.
+P-0057,C-0086,2025-02-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0058,C-0093,2025-02-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0059,C-0094,2026-03-10,HIGH_RISK_JURISDICTION,ESCALATED_AND_REPORTED,Unexplained transfers; reported to the financial intelligence unit.
+P-0060,C-0098,2025-04-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0061,C-0098,2025-05-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0062,C-0105,2025-04-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0063,C-0105,2025-12-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0064,C-0111,2025-01-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0065,C-0114,2025-03-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0066,C-0114,2026-06-10,RAPID_MOVEMENT,CLOSED_EXPLAINED,Same pattern as now; covered by the note on file.
+P-0067,C-0121,2025-06-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0068,C-0126,2025-02-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0069,C-0127,2025-01-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0070,C-0131,2025-10-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0071,C-0133,2026-01-10,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Same pattern as now; covered by the note on file.
+P-0072,C-0137,2025-10-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0073,C-0141,2025-06-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0074,C-0141,2025-01-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0075,C-0142,2025-02-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0076,C-0142,2025-05-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0077,C-0150,2025-01-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0078,C-0150,2025-09-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0079,C-0152,2025-05-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0080,C-0152,2025-10-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0081,C-0155,2025-12-15,STRUCTURING,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0082,C-0155,2025-09-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0083,C-0155,2026-02-10,HIGH_RISK_JURISDICTION,ESCALATED_AND_REPORTED,Unexplained transfers; reported to the financial intelligence unit.
+P-0084,C-0174,2025-07-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0085,C-0174,2025-01-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0086,C-0174,2026-01-10,DORMANT_REACTIVATION,ESCALATED_AND_REPORTED,Unexplained transfers; reported to the financial intelligence unit.
+P-0087,C-0175,2025-09-15,INCOME_MISMATCH,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0088,C-0175,2026-03-10,RAPID_MOVEMENT,CLOSED_EXPLAINED,Same pattern as now; covered by the note on file.
+P-0089,C-0178,2025-04-15,RAPID_MOVEMENT,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0090,C-0178,2025-06-15,HIGH_RISK_JURISDICTION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0091,C-0179,2025-03-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0092,C-0179,2025-10-15,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Activity matched the customer's documented income and spending.
+P-0093,C-0179,2026-03-10,DORMANT_REACTIVATION,CLOSED_EXPLAINED,Same pattern as now; covered by the note on file.

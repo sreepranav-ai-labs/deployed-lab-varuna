@@ -41,3 +41,46 @@ def alerts(split: str) -> list[dict]:
 
 def labels(split: str) -> list[dict]:
     return read_jsonl(DATA / f"labels_{split}.jsonl")
+
+
+# ---- m2: what an analyst finds by investigating (data/m2, written by data/generate_m2.py)
+M2 = DATA / "m2"
+
+
+def m2_alerts(split: str) -> list[dict]:
+    return read_jsonl(M2 / f"alerts_{split}.jsonl")
+
+
+def m2_labels(split: str) -> list[dict]:
+    return read_jsonl(M2 / f"labels_{split}.jsonl")
+
+
+def _csv(name: str) -> list[dict]:
+    with (M2 / name).open(encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+@lru_cache(maxsize=None)
+def prior_alerts() -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {}
+    for r in _csv("prior_alerts.csv"):
+        out.setdefault(r["customer_id"], []).append(r)
+    return out
+
+
+@lru_cache(maxsize=None)
+def screening() -> dict[str, dict]:
+    return {r["name"]: r for r in _csv("screening.csv")}
+
+
+@lru_cache(maxsize=None)
+def counterparty_records() -> dict[str, dict]:
+    return {r["name"]: r for r in _csv("counterparties.csv")}
+
+
+@lru_cache(maxsize=None)
+def media() -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {}
+    for r in read_jsonl(M2 / "media.jsonl"):
+        out.setdefault(r["customer_id"], []).append(r)
+    return out

@@ -1,0 +1,30 @@
+{"alert_id": "A-0001", "customer_id": "C-0001", "rule": "INCOME_MISMATCH", "raised_on": "2026-09-30", "window_start": "2026-09-13", "trigger_txn_ids": ["T-000007", "T-000008", "T-000009", "T-000010", "T-000011", "T-000012", "T-000013", "T-000014"]}
+{"alert_id": "A-0002", "customer_id": "C-0002", "rule": "RAPID_MOVEMENT", "raised_on": "2026-09-30", "window_start": "2026-09-10", "trigger_txn_ids": ["T-000021", "T-000022", "T-000023", "T-000024", "T-000025"]}
+{"alert_id": "A-0003", "customer_id": "C-0003", "rule": "HIGH_RISK_JURISDICTION", "raised_on": "2026-09-30", "window_start": "2026-07-04", "trigger_txn_ids": ["T-000032", "T-000033", "T-000034"]}
+{"alert_id": "A-0004", "customer_id": "C-0004", "rule": "RAPID_MOVEMENT", "raised_on": "2026-09-30", "window_start": "2026-08-26", "trigger_txn_ids": ["T-000041", "T-000042", "T-000043", "T-000044"]}
+{"alert_id": "A-0005", "customer_id": "C-0005", "rule": "INCOME_MISMATCH", "raised_on": "2026-09-30", "window_start": "2026-09-08", "trigger_txn_ids": ["T-000051", "T-000052", "T-000053", "T-000054", "T-000055", "T-000056", "T-000057", "T-000058"]}
+{"alert_id": "A-0006", "customer_id": "C-0006", "rule": "HIGH_RISK_JURISDICTION", "raised_on": "2026-09-30", "window_start": "2026-07-04", "trigger_txn_ids": ["T-000065", "T-000066", "T-000067", "T-000068"]}
+{"alert_id": "A-0007", "customer_id": "C-0007", "rule": "DORMANT_REACTIVATION", "raised_on": "2026-09-30", "window_start": "2026-09-06", "trigger_txn_ids": ["T-000070"]}
+{"alert_id": "A-0008", "customer_id": "C-0008", "rule": "INCOME_MISMATCH", "raised_on": "2026-09-30", "window_start": "2026-09-19", "trigger_txn_ids": ["T-000077", "T-000078", "T-000079", "T-000080", "T-000081", "T-000082", "T-000083", "T-000084"]}
+{"alert_id": "A-0009", "customer_id": "C-0009", "rule": "STRUCTURING", "raised_on": "2026-09-30", "window_start": "2026-09-02", "trigger_txn_ids": ["T-000088", "T-000089", "T-000090", "T-000091", "T-000092", "T-000093", "T-000094", "T-000095"]}
+{"alert_id": "A-0010", "customer_id": "C-0010", "rule": "DORMANT_REACTIVATION", "raised_on": "2026-09-30", "window_start": "2026-09-11", "trigger_txn_ids": ["T-000107", "T-000108", "T-000109", "T-000110"]}
+{"alert_id": "A-0011", "customer_id": "C-0011", "rule": "INCOME_MISMATCH", "raised_on": "2026-09-30", "window_start": "2026-09-05", "trigger_txn_ids": ["T-000117"]}
+{"alert_id": "A-0012", "customer_id": "C-0012", "rule": "INCOME_MISMATCH", "raised_on": "2026-09-30", "window_start": "2026-09-16", "trigger_txn_ids": ["T-000124", "T-000125", "T-000126", "T-000127", "T-000128", "T-000129", "T-000130", "T-000131"]}
+{"alert_id": "A-0013", "customer_id": "C-0013", "rule": "RAPID_MOVEMENT", "raised_on": "2026-09-30", "window_start": "2026-09-17", "trigger_txn_ids": ["T-000138", "T-000139", "T-000140", "T-000141"]}
+{"alert_id": "A-0021", "customer_id": "C-0021", "rule": "INCOME_MISMATCH", "raised_on": "2026-09-30", "window_start": "2026-09-11", "trigger_txn_ids": ["T-000218"]}
+{"alert_id": "A-0022", "customer_id": "C-0022", "rule": "HIGH_RISK_JURISDICTION", "raised_on": "2026-09-30", "window_start": "2026-07-04", "trigger_txn_ids": ["T-000225", "T-000226", "T-000227"]}
+{"alert_id": "A-0026", "customer_id": "C-0026", "rule": "RAPID_MOVEMENT", "raised_on": "2026-09-30", "window_start": "2026-09-24", "trigger_txn_ids": ["T-000270", "T-000271"]}
+{"alert_id": "A-0029", "customer_id": "C-0029", "rule": "STRUCTURING", "raised_on": "2026-09-30", "window_start": "2026-08-22", "trigger_txn_ids": ["T-000295", "T-000296", "T-000297", "T-000298", "T-000299", "T-000300"]}
+{"alert_id": "A-0032", "customer_id": "C-0032", "rule": "HIGH_RISK_JURISDICTION", "raised_on": "2026-09-30", "window_start": "2026-07-04", "trigger_txn_ids": ["T-000339", "T-000340", "T-000341"]}
+{"alert_id": "A-0037", "customer_id": "C-0037", "rule": "RAPID_MOVEMENT", "raised_on": "2026-09-30", "window_start": "2026-09-22", "trigger_txn_ids": ["T-000379", "T-000380"]}
+{"alert_id": "A-0041", "customer_id": "C-0041", "rule": "HIGH_RISK_JURISDICTION", "raised_on": "2026-09-30", "window_start": "2026-07-04", "trigger_txn_ids": ["T-000409", "T-000410", "T-000411"]}
+{"alert_id": "A-0043", "customer_id": "C-0043", "rule": "STRUCTURING", "raised_on": "2026-09-30", "window_start": "2026-09-14", "trigger_txn_ids": ["T-000426", "T-000427", "T-000428", "T-000429", "T-000430", "T-000431", "T-000432", "T-000433"]}
+{"alert_id": "A-0044", "customer_id": "C-0044", "rule": "INCOME_MISMATCH", "raised_on": "2026-09-30", "window_start": "2026-09-10", "trigger_txn_ids": ["T-000450"]}
+{"alert_id": "A-0045", "customer_id": "C-0045", "rule": "HIGH_RISK_JURISDICTION", "raised_on": "2026-09-30", "window_start": "2026-07-04", "trigger_txn_ids": ["T-000457", "T-000458", "T-000459"]}
+{"alert_id": "A-0047", "customer_id": "C-0047", "rule": "HIGH_RISK_JURISDICTION", "raised_on": "2026-09-30", "window_start": "2026-07-04", "trigger_txn_ids": ["T-000480", "T-000481", "T-000482"]}
+{"alert_id": "A-0051", "customer_id": "C-0051", "rule": "STRUCTURING", "raised_on": "2026-09-30", "window_start": "2026-09-11", "trigger_txn_ids": ["T-000519", "T-000520", "T-000521", "T-000522", "T-000523"]}
+{"alert_id": "A-0052", "customer_id": "C-0052", "rule": "HIGH_RISK_JURISDICTION", "raised_on": "2026-09-30", "window_start": "2026-07-04", "trigger_txn_ids": ["T-000540", "T-000541", "T-000542"]}
+{"alert_id": "A-0053", "customer_id": "C-0053", "rule": "DORMANT_REACTIVATION", "raised_on": "2026-09-30", "window_start": "2026-09-13", "trigger_txn_ids": ["T-000544"]}
+{"alert_id": "A-0056", "customer_id": "C-0056", "rule": "DORMANT_REACTIVATION", "raised_on": "2026-09-30", "window_start": "2026-08-26", "trigger_txn_ids": ["T-000573", "T-000574"]}
+{"alert_id": "A-0057", "customer_id": "C-0057", "rule": "STRUCTURING", "raised_on": "2026-09-30", "window_start": "2026-09-11", "trigger_txn_ids": ["T-000578", "T-000579", "T-000580", "T-000581", "T-000582", "T-000583", "T-000584"]}
+{"alert_id": "A-0060", "customer_id": "C-0060", "rule": "RAPID_MOVEMENT", "raised_on": "2026-09-30", "window_start": "2026-08-25", "trigger_txn_ids": ["T-000625", "T-000626"]}
